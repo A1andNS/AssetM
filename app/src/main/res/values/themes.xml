@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 仅作为启动窗口/兼容性主题；实际界面由 Jetpack Compose 的 Material3 主题渲染 -->
+    <style name="Theme.AssetM" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

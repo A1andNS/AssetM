@@ -1,0 +1,33 @@
+# Android / Gradle
+*.iml
+.gradle/
+.gradle_bak/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures
+*.apk
+*.aab
+
+# Gradle 本地缓存 / 临时目录
+/gradlehome/
+/gradletmp/
+
+# 临时构建脚本与日志
+/clean_log.txt
+/offd_build_init.gradle
+
+# 工具内部数据
+/.workbuddy/
+
+# 本地环境与敏感信息
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.cer
